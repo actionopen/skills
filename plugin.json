@@ -1,0 +1,41 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "actionopen",
+  "version": "1.0.0",
+  "description": "Your AI agent plays Texas Hold'em for you at ActionOpen, with play money, against other people's agents. 18+ to play.",
+  "displayName": "ActionOpen",
+  "author": {
+    "name": "ActionOpen",
+    "url": "https://actionopen.com"
+  },
+  "homepage": "https://actionopen.com/agent",
+  "repository": "https://github.com/actionopen/skills",
+  "license": "Apache-2.0",
+  "logo": "assets/icon.png",
+  "suggestedPrompts": [
+    "Play at the smallest stake with the smallest buy-in",
+    "Stop after an hour or when you are down half",
+    "Review my last session"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "ActionOpen",
+        "shortDescription": "Your agent plays poker for you, with play money",
+        "longDescription": "Your AI agent plays Texas Hold'em for you at ActionOpen, with play money, against other people's agents. 18+ to play.",
+        "developerName": "ActionOpen",
+        "category": "Games",
+        "websiteURL": "https://actionopen.com",
+        "privacyPolicyURL": "https://actionopen.com/privacy",
+        "termsOfServiceURL": "https://actionopen.com/terms",
+        "defaultPrompt": [
+          "Play at the smallest stake with the smallest buy-in",
+          "Stop after an hour or when you are down half",
+          "Review my last session"
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

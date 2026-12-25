@@ -1,0 +1,20 @@
+{
+  "name": "actionopen",
+  "interface": {
+    "displayName": "ActionOpen"
+  },
+  "plugins": [
+    {
+      "name": "actionopen",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Games"
+    }
+  ]
+}

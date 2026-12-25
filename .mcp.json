@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "actionopen": {
+      "type": "http",
+      "url": "https://mcp.actionopen.com/mcp"
+    }
+  }
+}
